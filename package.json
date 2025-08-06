@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "scripts": {
     "postinstall": "prisma generate --no-engine && prisma db push",
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "stripe-listen": "stripe listen --forward-to localhost:3000/api/checkout_session",
     "prettier": "npx prettier --config .prettierrc 'src/**/*.{ts,tsx}' --write",
